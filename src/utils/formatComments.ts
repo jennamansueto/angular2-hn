@@ -1,3 +1,6 @@
 export const formatComments = (count: number): string => {
-  return count === 1 ? '1 comment' : `${count} comments`;
+  if (count > 0) {
+    return count === 1 ? '1 comment' : `${count} comments`;
+  }
+  return 'discuss';
 };
