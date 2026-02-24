@@ -1,0 +1,29 @@
+{
+    "compilerOptions": {
+        "baseUrl": "./",
+        "outDir": "./dist/react",
+        "sourceMap": true,
+        "declaration": true,
+        "module": "esnext",
+        "moduleResolution": "node",
+        "target": "es2015",
+        "jsx": "react",
+        "esModuleInterop": true,
+        "strict": true,
+        "skipLibCheck": true,
+        "types": [
+            "react",
+            "react-dom"
+        ],
+        "lib": [
+            "es2018",
+            "dom"
+        ]
+    },
+    "include": [
+        "src/react/**/*"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+}
